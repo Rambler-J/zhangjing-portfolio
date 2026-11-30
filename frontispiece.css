@@ -792,3 +792,15 @@ dialog#ab-viewer[open] { display: block; }
 .game-case__rating{margin:.6rem 0 0;font-size:.9rem;letter-spacing:.01em}
 .game-case__rating a{color:#8a5a2e;text-decoration:underline;text-underline-offset:3px}
 .game-case__rating a:hover{color:#6d4522}
+
+/* 暗黑案例：右侧与左侧主视觉等高 */
+.game-case__spread{align-items:stretch}
+.game-case__copy{display:flex;flex-direction:column}
+.game-case__video{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;margin:0}
+.game-case__video .folio-frame{flex:1 1 auto;min-height:0}
+.game-case__video .folio-frame video{width:100%;height:100%;object-fit:cover;display:block}
+.game-case__rating{margin-top:.55rem}
+
+.game-case__copy{height:100%}
+.game-case__video .folio-frame{min-height:0;overflow:hidden}
+.game-case__video video{min-height:0}
