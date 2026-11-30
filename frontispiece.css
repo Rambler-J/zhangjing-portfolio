@@ -753,3 +753,15 @@ dialog#ab-viewer[open] { display: block; }
 
 .folio-showcase.reel{background:var(--front-ink,#10191f);color:var(--front-paper,#f5f1e8)}
 .reel .reel-head h2{color:var(--front-paper,#f5f1e8)}
+
+/* 地编作品集首屏：关键数据条 */
+.folio-front .folio-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.9rem;margin:.2rem auto .6rem;padding:1.1rem 0 1.2rem;border-top:1px solid #d7cfc0;border-bottom:1px solid #d7cfc0}
+.folio-front .folio-stats>div{display:flex;flex-direction:column;gap:.25rem;border-left:1px solid #d7cfc0;padding-left:clamp(.7rem,1.2vw,1.3rem)}
+.folio-front .folio-stats>div:first-child{border-left:0;padding-left:0}
+.folio-front .folio-stats dt{order:2;font-size:12.5px;letter-spacing:.05em;color:#6d7c70}
+.folio-front .folio-stats dd{order:1;margin:0;font-size:14px;color:#414b49}
+.folio-front .folio-stats b{font-family:var(--font-display,"Songti SC","Noto Serif CJK SC",serif);font-size:clamp(26px,2.5vw,38px);font-weight:600;line-height:1;color:#8a5a2e;margin-right:.12em;letter-spacing:.01em}
+@media(max-width:760px){
+  .folio-front .folio-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1rem}
+  .folio-front .folio-stats>div:nth-child(odd){border-left:0;padding-left:0}
+}
