@@ -765,3 +765,10 @@ dialog#ab-viewer[open] { display: block; }
   .folio-front .folio-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem 1rem}
   .folio-front .folio-stats>div:nth-child(odd){border-left:0;padding-left:0}
 }
+
+/* 工作经历：项目贡献列表 */
+.cv-record__contrib{margin:.55rem 0 0;padding-top:.5rem;border-top:1px dashed #cfc8ba}
+.cv-record__contrib b{display:block;font:600 .74rem/1.5 var(--font-body,"PingFang SC","Microsoft YaHei",sans-serif);letter-spacing:.16em;color:#8a5a2e;margin-bottom:.3rem}
+.cv-record__contrib ol{margin:0;padding-left:1.15rem}
+.cv-record__contrib li{font-size:.92rem;line-height:1.72;color:#414b49;margin:.15rem 0}
+.cv-record__contrib strong{color:#1d3b2b}
