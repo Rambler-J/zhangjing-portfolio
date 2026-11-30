@@ -742,3 +742,14 @@ dialog#ab-viewer[open] { display: block; }
   }
   .colophon__download { grid-column: 1 / -1; }
 }
+
+/* 首屏放地编场景；实机演示单独成段，排在美术作品之后 */
+.folio-showcase .folio-exhibit{grid-template-columns:minmax(0,1fr)}
+.reel{padding-block:clamp(26px,2.8vw,48px)}
+.reel-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid #3a4440;margin-bottom:clamp(16px,1.8vw,26px)}
+.reel-head h2{font:600 clamp(24px,2.4vw,36px)/1.4 var(--font-serif);letter-spacing:.03em}
+.reel-head span{font-size:13.5px;color:#b8c0b9}
+.reel .folio-screen{width:100%;max-width:1120px;margin-inline:auto}
+
+.folio-showcase.reel{background:var(--front-ink,#10191f);color:var(--front-paper,#f5f1e8)}
+.reel .reel-head h2{color:var(--front-paper,#f5f1e8)}
