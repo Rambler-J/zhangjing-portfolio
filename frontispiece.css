@@ -788,3 +788,7 @@ dialog#ab-viewer[open] { display: block; }
 .folio-front .folio-skills b{font-size:.72rem;letter-spacing:.16em;color:#8a5a2e;font-weight:650;margin-right:.55rem}
 
 .folio-front .folio-skills span{white-space:nowrap}
+
+.game-case__rating{margin:.6rem 0 0;font-size:.9rem;letter-spacing:.01em}
+.game-case__rating a{color:#8a5a2e;text-decoration:underline;text-underline-offset:3px}
+.game-case__rating a:hover{color:#6d4522}
