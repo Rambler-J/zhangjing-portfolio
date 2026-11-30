@@ -809,3 +809,9 @@ dialog#ab-viewer[open] { display: block; }
 @media (max-width:64rem){.game-case__lead--head{margin:.6rem 0 0;max-width:none;align-self:flex-start}}
 
 .game-archive{padding-bottom:clamp(2rem,3.2vw,3rem)}
+
+/* 向猛鬼射击：把玩法介绍紧挨着大标题，右边只留 制作人/开放测试 */
+#ghost .game-case__heading{justify-content:flex-start;align-items:center;gap:0}
+#ghost .game-case__heading > div:first-child{flex:0 0 auto}
+#ghost .game-case__lead--head{flex:1 1 auto;margin:0 0 0 clamp(1.5rem,4vw,4rem);max-width:none;align-self:center;text-align:left}
+#ghost .game-case__meta{margin-left:auto;flex:0 0 auto}
