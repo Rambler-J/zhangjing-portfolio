@@ -782,3 +782,9 @@ dialog#ab-viewer[open] { display: block; }
 .cv-edu b{color:var(--cv-ink,#10191f);font-weight:650;font-size:1.02rem}
 .cv-edu span{color:var(--cv-secondary,#46504e);font-size:.95rem}
 @media(max-width:43rem){.cv-edu p{grid-template-columns:1fr;gap:.2rem}}
+
+/* 首屏常用软件一行 */
+.folio-front .folio-skills{margin:.55rem 0 0;font-size:.82rem;line-height:1.8;color:#4a5754}
+.folio-front .folio-skills b{font-size:.72rem;letter-spacing:.16em;color:#8a5a2e;font-weight:650;margin-right:.55rem}
+
+.folio-front .folio-skills span{white-space:nowrap}
