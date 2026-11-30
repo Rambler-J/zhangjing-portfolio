@@ -290,3 +290,8 @@ h1,h2,h3,p,figure{margin:0}
 /* 修正：作品图按 16:9 裁切，不被 HTML 的 height 属性锁死 */
 .work-item a img{height:auto}
 .scene-picks img{height:auto}
+
+/* 案例标题改为岗位后，主案例标题不再用游戏名的大字号 */
+.case.major h2{font-size:clamp(38px,3.4vw,58px)}
+.scene-picks--two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.scene-picks--two img{aspect-ratio:2.12}
