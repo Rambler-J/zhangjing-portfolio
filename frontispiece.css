@@ -772,3 +772,13 @@ dialog#ab-viewer[open] { display: block; }
 .cv-record__contrib ol{margin:0;padding-left:1.15rem}
 .cv-record__contrib li{font-size:.92rem;line-height:1.72;color:#414b49;margin:.15rem 0}
 .cv-record__contrib strong{color:#1d3b2b}
+
+/* 教育经历 */
+.cv-sheet__sub{margin-top:clamp(1.6rem,2.4vw,2.4rem)}
+.cv-sheet__sub h3{margin:0 0 .6rem;padding-bottom:.5rem;border-bottom:2px solid var(--cv-ink,#10191f);font-family:var(--font-display,"Songti SC","Noto Serif CJK SC",SimSun,serif);font-size:clamp(1.5rem,2.2vw,2.1rem);font-weight:650;letter-spacing:-.02em}
+.cv-edu p{display:grid;grid-template-columns:var(--cv-columns);gap:var(--cv-gap);align-items:baseline;margin:0;padding:.7rem 0;border-bottom:1px solid var(--cv-rule,#c5bfb0)}
+.cv-edu p:last-child{border-bottom:0}
+.cv-edu time{color:var(--cv-copper,#814024);font-weight:630;font-variant-numeric:tabular-nums;font-size:.9rem}
+.cv-edu b{color:var(--cv-ink,#10191f);font-weight:650;font-size:1.02rem}
+.cv-edu span{color:var(--cv-secondary,#46504e);font-size:.95rem}
+@media(max-width:43rem){.cv-edu p{grid-template-columns:1fr;gap:.2rem}}
