@@ -819,3 +819,12 @@ dialog#ab-viewer[open] { display: block; }
 .game-case__points{margin:.7rem 0 0;padding-left:1.1rem;font-size:.86rem;line-height:1.72;color:#33463a}
 .game-case__points li{margin:.2rem 0}
 .game-case__points b{color:#172820}
+
+/* 图片/视频防复制（右键、拖拽、长按保存都拦掉） */
+img, video, canvas, figure {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
